@@ -35,3 +35,24 @@ Example: GET `http://polr.cf/api.php?apikey=hunter2&action=lookup&url=3`
 
 Remember that the `url` argument must be urlencoded (unless it is passed as a
 POST parameter).
+
+### Response
+
+The API will respond in plain text. For `lookup` and `shorten`, it will reply with a URL, e.g `http://polr.cf/123` or `http://alookedupurl.com` . 
+
+### Code Examples
+
+#### PHP
+
+`<?php
+$shortenedurl = file_get_contents('http://polr.cf/api.php?apikey=key&action=shorten&url=http://google.com');
+echo "The shortened version of http://google.com is $shortenedurl";
+?>`
+
+#### Python
+
+`import urllib2
+response = urllib2.urlopen('http://polr.cf/api.php?apikey=key&action=shorten&url=http://google.com')
+short = response.read()
+print "Polr Shortened Google URL "+short
+`
