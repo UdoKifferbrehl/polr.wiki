@@ -44,15 +44,18 @@ The API will respond in plain text. For `lookup` and `shorten`, it will reply wi
 
 #### PHP
 
-`<?php
+```
+<?php
 $shortenedurl = file_get_contents('http://polr.cf/api.php?apikey=key&action=shorten&url=http://google.com');
 echo "The shortened version of http://google.com is $shortenedurl";
-?>`
+?>
+```
 
 #### Python
 
-`import urllib2
+```
+import urllib2
 response = urllib2.urlopen('http://polr.cf/api.php?apikey=key&action=shorten&url=http://google.com')
 short = response.read()
 print "Polr Shortened Google URL "+short
-`
+```
