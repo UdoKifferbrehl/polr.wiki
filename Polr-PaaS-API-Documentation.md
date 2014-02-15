@@ -1,5 +1,3 @@
-# API Documentation
-
 ## API Endpoints
 All API calls should be directed to `/api.php`.
 
