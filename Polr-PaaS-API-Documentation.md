@@ -59,3 +59,7 @@ response = urllib2.urlopen('http://polr.cf/api.php?apikey=key&action=shorten&url
 short = response.read()
 print "Polr Shortened Google URL "+short
 ```
+
+#### Node.js
+
+```Todo```
