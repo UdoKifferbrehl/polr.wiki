@@ -50,8 +50,8 @@ echo "The shortened version of http://google.com is $shortenedurl";
 ?>
 ```
 
-#### Python
-
+#### Python 
+(someone please improve)
 ```
 import urllib2
 response = urllib2.urlopen('http://PATHTOPOLR/api.php?apikey=key&action=shorten&url=http://google.com')
