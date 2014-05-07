@@ -6,6 +6,7 @@ You will need to request an API key from a developer in order to use the Polr
 API. Once you have one, send it as the GET or POST variable `apikey`. This is
 required for every API call. If the API key is not sent, or is invalid, the API
 will return with the status code 401 (Unauthorized). 
+
 Request an API key by joining our IRC channel (freenode, #polr), or by emailing us (support@polr.cf).
 
 ## Actions
