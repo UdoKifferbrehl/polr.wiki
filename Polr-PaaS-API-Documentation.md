@@ -59,7 +59,20 @@ response = urllib2.urlopen('http://polr.cf/api.php?apikey=key&action=shorten&url
 short = response.read()
 print "Polr Shortened Google URL "+short
 ```
+or use our Python wrapper (by skasturi):
+
+First, install the wrapper through PyPi. `pip install polr`. then, import the module, then:
+
+```
+import polr
+
+polr.apikey = "yourkeyhere"
+
+url = polr.shorten("http://google.com")
+```
 
 #### Node.js
 
-```Todo```
+You may perform a GET request to Polr's servers in order to shorten a URL, or use our Node.js wrapper (by fwilson).
+
+Install the wrapper `npm install polr`, then *docs needed*. https://www.npmjs.org/package/polr
