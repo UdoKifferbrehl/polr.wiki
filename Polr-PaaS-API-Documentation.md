@@ -46,7 +46,7 @@ The API will respond in plain text. For `lookup` and `shorten`, it will reply wi
 
 #### PHP
 
-```
+```php
 <?php
 $shortenedurl = file_get_contents('http://polr.cf/api.php?apikey=key&action=shorten&url=http://google.com');
 echo "The shortened version of http://google.com is $shortenedurl";
@@ -54,23 +54,16 @@ echo "The shortened version of http://google.com is $shortenedurl";
 ```
 
 #### Python
-
-```
-import urllib2
-response = urllib2.urlopen('http://polr.cf/api.php?apikey=key&action=shorten&url=http://google.com')
-short = response.read()
-print "Polr Shortened Google URL "+short
-```
-or use our Python wrapper (by skasturi):
+Use our Python wrapper (by skasturi):
 
 First, install the wrapper through PyPi. `pip install polr`. then, import the module, then:
 
-```
-import polr
+```python
+from polr import api
 
-polr.apikey = "yourkeyhere"
-
-url = polr.shorten("http://google.com")
+polr = api(apikey = "yourkeyhere")
+polr.shorten("http://google.com")
+>> u'http://polr.cf/1'
 ```
 
 #### Node.js
