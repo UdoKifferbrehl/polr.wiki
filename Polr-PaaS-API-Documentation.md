@@ -71,3 +71,7 @@ polr.shorten("http://google.com")
 You may perform a GET request to Polr's servers in order to shorten a URL, or use our Node.js wrapper (by fwilson).
 
 Install the wrapper `npm install polr`, then *docs needed*. https://www.npmjs.org/package/polr
+
+#### Shell
+
+You may perform API calls through your shell by installing `polr-cli`. https://github.com/Cydrobolt/polr-CLI
