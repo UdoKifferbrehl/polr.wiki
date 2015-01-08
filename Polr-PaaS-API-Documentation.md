@@ -2,12 +2,12 @@
 All API calls should be directed to `/api.php`.
 
 ## API keys
-You will need to request an API key from a developer in order to use the Polr
-API. Once you have one, send it as the GET or POST variable `apikey`. This is
-required for every API call. If the API key is not sent, or is invalid, the API
+You will need to request an API key in order to use the Polr
+API at high volume. By default, all users may utilize the public API endpoint (route requests to `/publicapi.php` rather than `/api.php`) at a limited rate. If you have an API key, send it as the GET or POST variable `apikey`. This is
+required for every API call. If the API key is invalid, the API
 will return with the status code 401 (Unauthorized). 
 
-Request an API key by joining our IRC channel (freenode, #polr), or by emailing us (support@polr.cf).
+Request an API key by joining our IRC channel (freenode, #polr), or by emailing us (support@polr.me).
 
 ## Actions
 Actions are passed in the GET or POST variable `action`. There are currently
