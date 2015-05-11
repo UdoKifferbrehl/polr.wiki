@@ -1,4 +1,4 @@
-###Default: ![](http://i.imgur.com/xdLuaHL.png)
+###Default/Classic: ![](http://i.imgur.com/cUBDoOh.png) 
 ###Midnight Black: ![](http://i.imgur.com/DiJyI1A.png)
 ###Cheery: ![](http://i.imgur.com/JFBrLQJ.png)
 ###Orange: ![](http://i.imgur.com/mkSWcsr.png)
