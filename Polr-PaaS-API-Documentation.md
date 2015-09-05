@@ -23,7 +23,7 @@ The `shorten` action takes a single argument: `url`. This is the URL to
 shorten. The API will return with a plain text response containing a
 shortened URL.
 
-Example: GET `http://polr.cf/api.php?apikey=key&action=shorten&url=http://google.com`
+Example: GET `http://polr.me/api.php?apikey=key&action=shorten&url=http://google.com`
 
 Remember that the `url` argument must be urlencoded (unless it is passed as a
 POST parameter).
@@ -33,14 +33,14 @@ The `lookup` action takes a single argument: `url`. This is the URL to
 lookup. If it exists, the API will return with the destination of that URL. If
 it does not exist, the API will return with the status code 404 (Not Found).
 
-Example: GET `http://polr.cf/api.php?apikey=hunter2&action=lookup&url=3`
+Example: GET `http://polr.me/api.php?apikey=hunter2&action=lookup&url=3`
 
 Remember that the `url` argument must be urlencoded (unless it is passed as a
 POST parameter).
 
 ### Response
 
-The API will respond in plain text. For `lookup` and `shorten`, it will reply with a URL, e.g `http://polr.cf/123` or `http://alookedupurl.com` . 
+The API will respond in plain text. For `lookup` and `shorten`, it will reply with a URL, e.g `http://polr.me/123` or `http://alookedupurl.com` . 
 
 ### Code Examples
 
@@ -48,7 +48,7 @@ The API will respond in plain text. For `lookup` and `shorten`, it will reply wi
 
 ```php
 <?php
-$shortenedurl = file_get_contents('http://polr.cf/api.php?apikey=key&action=shorten&url=http://google.com');
+$shortenedurl = file_get_contents('http://polr.me/api.php?apikey=key&action=shorten&url=http://google.com');
 echo "The shortened version of http://google.com is $shortenedurl";
 ?>
 ```
