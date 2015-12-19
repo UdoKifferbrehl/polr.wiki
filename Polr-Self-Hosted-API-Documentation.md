@@ -43,7 +43,7 @@ The API will respond in plain text. For `lookup` and `shorten`, it will reply wi
 
 #### PHP
 
-```
+```php
 <?php
 $shortenedurl = file_get_contents('http://PATHTOPOLR/api.php?apikey=key&action=shorten&url=http://google.com');
 echo "The shortened version of http://google.com is $shortenedurl";
@@ -51,10 +51,8 @@ echo "The shortened version of http://google.com is $shortenedurl";
 ```
 
 #### Python 
-(someone please improve)
-```
-import urllib2
-response = urllib2.urlopen('http://PATHTOPOLR/api.php?apikey=key&action=shorten&url=http://google.com')
-short = response.read()
-print "Polr Shortened Google URL "+short
+```python
+import requests
+res = requests.get('http://PATHTOPOLR/api.php?apikey=key&action=shorten&url=http://google.com')
+shortened_url = res.text
 ```
