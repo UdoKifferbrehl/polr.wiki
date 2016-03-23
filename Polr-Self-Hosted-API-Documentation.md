@@ -1,3 +1,5 @@
+Docs for legacy 1.x only -- for documentation regarding Polr 2.x, see [docs.polr.me](http://docs.polr.me)
+
 ## API Endpoints
 All API calls should be directed to `/api.php`.
 
