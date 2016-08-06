@@ -15,3 +15,5 @@ Endpoint URL: https://polr.me/publicapi.php?action=shorten&url=%long-url%
 Make sure there are no spaces in the endpoint URL. Then save it and go back to the app's main page. Select "custom" in the drop-down for provider. You can also set it as your default option in the app settings if you want. 
 Now you can enter any long URL in the box and it will be shortened with Polr.me. 
 I've attached a screenshot of the app to show it works with [https://polr.me/ Polr.me]. If you run into any problems while setting it up, please contact me.
+
+![URL Manager by Kizito Nwose with Polr.me](https://cloud.githubusercontent.com/assets/16610908/17456701/523d71de-5be1-11e6-9586-e750826c6aa4.jpg)
